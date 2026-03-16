@@ -1,0 +1,30 @@
+[
+  {
+    "nombre": "Dr. Alejandro Sanz",
+    "especialidad": "Cardiología",
+    "foto": "alejandro-sanz.jpg",
+    "horario": "Lun - Vie, 8:00 AM - 2:00 PM",
+    "consultorio": "Piso 2, Consultorio 201"
+  },
+  {
+    "nombre": "Dra. Elena Martínez",
+    "especialidad": "Pediatría",
+    "foto": "elena-martinez.jpg",
+    "horario": "Mar - Jue, 10:00 AM - 4:00 PM",
+    "consultorio": "Piso 1, Consultorio 105"
+  },
+  {
+    "nombre": "Dr. Ricardo Tovar",
+    "especialidad": "Traumatología",
+    "foto": "ricardo-tovar.jpg",
+    "horario": "Lun - Mié, 2:00 PM - 6:00 PM",
+    "consultorio": "Piso 3, Consultorio 305"
+  },
+  {
+    "nombre": "Dra. Sofía Castro",
+    "especialidad": "Ginecología",
+    "foto": "sofia-castro.jpg",
+    "horario": "Vie, 9:00 AM - 5:00 PM",
+    "consultorio": "Piso 2, Consultorio 210"
+  }
+]

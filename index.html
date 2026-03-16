@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Salud & Bienestar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <div class="logo"><i class="fas fa-heartbeat"></i> Salud & Bienestar</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#especialistas">Especialistas</a></li>
+                <li><a href="#citas" class="btn-cita-nav">Pedir Cita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="nosotros" class="nosotros">
+        <div class="nosotros-contenedor">
+            <div class="nosotros-info">
+                <h2>Nuestra Historia y Misión</h2>
+                <p>Somos una clínica comprometida con la excelencia médica y el trato humano. Nuestra misión es facilitar el acceso a la salud con tecnología de vanguardia y un equipo de profesionales altamente calificados.</p>
+            </div>
+            <div class="nosotros-img">
+                <img src="tu-imagen-nosotros.jpg" alt="Instalaciones de la Clínica">
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <h2 style="margin-bottom:40px; font-size: 2.5rem;">Nuestros Servicios</h2>
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <img src="urgencias.jpg" alt="Urgencias">
+                <h3>Urgencias</h3>
+                <p>Atención inmediata las 24 horas.</p>
+            </div>
+            <div class="servicio-card">
+                <img src="laboratorio.jpg" alt="Laboratorio">
+                <h3>Laboratorio</h3>
+                <p>Análisis clínicos especializados.</p>
+            </div>
+            <div class="servicio-card">
+                <img src="rayos-x.jpg" alt="Rayos X">
+                <h3>Rayos X</h3>
+                <p>Diagnóstico por imagen avanzado.</p>
+            </div>
+            <div class="servicio-card">
+                <img src="odontologia.jpg" alt="Odontología">
+                <h3>Odontología</h3>
+                <p>Salud dental para toda la familia.</p>
+            </div>
+            <div class="servicio-card">
+                <img src="pediatria.jpg" alt="Pediatría">
+                <h3>Pediatría</h3>
+                <p>Cuidado integral para niños.</p>
+            </div>
+            <div class="servicio-card">
+                <img src="cardiologia.jpg" alt="Cardiología">
+                <h3>Cardiología</h3>
+                <p>Especialistas en salud del corazón.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="especialistas" style="padding: 80px 5%;">
+        <h2 style="text-align:center; margin-bottom:40px;">Nuestros Especialistas</h2>
+        <div id="grid-docs" class="especialistas-grid"></div>
+    </section>
+
+    <section id="citas" class="citas">
+        <div class="form-box">
+            <h2>Pedir Cita</h2>
+            <form id="form-cita">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="text" id="cedula" placeholder="Cédula" required>
+                <input type="email" id="correo" placeholder="Correo electrónico" required>
+                <select id="especialidad" required>
+                    <option value="">Seleccione Especialidad</option>
+                    <option value="Cardiología">Cardiología</option>
+                    <option value="Pediatría">Pediatría</option>
+                    <option value="Traumatología">Traumatología</option>
+                    <option value="Ginecología">Ginecología</option>
+                </select>
+                <input type="date" id="fecha" required>
+                <button type="submit" class="btn-form">Agendar Cita</button>
+            </form>
+        </div>
+        <div class="citas-registro">
+            <h2>Mis Citas</h2>
+            <div id="lista-citas"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p style="margin-top: 20px;">📍 Av. Universidad, Edif. Salud, Valencia.</p>
+        <p>&copy; 2026 Clínica Salud & Bienestar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <label for="medicoP">Seleccione el Médico:</label>
+<select id="medicoP">
+    <option value="">-- Cargando especialistas... --</option>
+</select>
+
+</body>
+</html>
